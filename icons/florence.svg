@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Florence Cathedral dome, Florence</title>
+<path d="M13 37C13 24 22 16 29 13H35C42 16 51 24 51 37"/>
+<path d="M29 13V9H35V13M32 9V5.25"/>
+<path d="M25 37C25 27 27 19 29 13M39 37C39 27 37 19 35 13"/>
+<path d="M10 37H54M13 37V56M51 37V56"/>
+<path d="M13 47Q6 48 6 56H58Q58 48 51 47"/>
+<path d="M25 37V56M39 37V56"/>
+<circle cx="32" cy="46.5" r="2.8"/>
+</svg>

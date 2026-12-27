@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Belém Tower, Lisbon</title>
+<path d="M18 21V9H22.5V13H27.5V9H32V21"/>
+<path d="M9 29V21L13.5 15L18 21V29ZM32 29V21L36.5 15L41 21V29Z"/>
+<path d="M13.5 29V56M36.5 29V56"/>
+<path d="M18 23H32M13.5 38H36.5"/>
+<path d="M21 56V49A4 4 0 0 1 29 49V56"/>
+<path d="M25 29V32"/>
+<path d="M36.5 44H42V40H47V44H50"/>
+<path d="M50 46V39L54 33L58 39V46Z"/>
+<path d="M54 46V56"/>
+<path d="M6 56H58"/>
+</svg>

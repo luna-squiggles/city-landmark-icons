@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Helsinki Cathedral, Helsinki</title>
+  <path d="M7 56H57M11 50H53"/>
+  <path d="M14 50V35H50V50"/>
+  <path d="M21.5 35L32 27L42.5 35"/>
+  <path d="M25 32V18H39V32"/>
+  <path d="M25 18A7 7 0 0 1 39 18"/>
+  <path d="M32 11V5.5"/>
+  <path d="M12.5 35V29A3.5 3.5 0 0 1 19.5 29V35M16 25.5V22"/>
+  <path d="M44.5 35V29A3.5 3.5 0 0 1 51.5 29V35M48 25.5V22"/>
+  <path d="M23 40V50M29 40V50M35 40V50M41 40V50"/>
+</svg>

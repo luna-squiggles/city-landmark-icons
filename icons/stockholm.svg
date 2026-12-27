@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Stockholm City Hall, Stockholm</title>
+  <path d="M5.5 56H58.5"/>
+  <path d="M38 56V24H54V56"/>
+  <path d="M40 24V17M46 24V17M52 24V17"/>
+  <path d="M38.5 17H53.5"/>
+  <path d="M46 17V9M40 14V12M52 14V12"/>
+  <path d="M38 40H15M6 56V36H15V56"/>
+  <path d="M6 36A4.5 4.5 0 0 1 15 36M10.5 31V27"/>
+  <path d="M21 56V52A2.5 2.5 0 0 1 31 52V56"/>
+  <path d="M46 31V38"/>
+  <circle cx="46" cy="6.3" r="2.3" fill="currentColor" stroke="none"/>
+  <circle cx="40" cy="10.5" r="2.3" fill="currentColor" stroke="none"/>
+  <circle cx="52" cy="10.5" r="2.3" fill="currentColor" stroke="none"/>
+</svg>

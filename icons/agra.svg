@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Taj Mahal, Agra</title>
+<path d="M25 29C18 22 23 16 32 10C41 16 46 22 39 29"/>
+<path d="M32 10V5.25"/>
+<path d="M25 35V29H39V35"/>
+<path d="M14 56V35H50V56"/>
+<path d="M15 35V31.5A3 3 0 0 1 21 31.5V35M43 35V31.5A3 3 0 0 1 49 31.5V35"/>
+<path d="M26 56V48Q26 44.5 32 41Q38 44.5 38 48V56"/>
+<path d="M20 45V48M44 45V48"/>
+<path d="M6 56V22M58 56V22"/>
+<path d="M5.25 56H60"/>
+</svg>

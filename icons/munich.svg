@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Frauenkirche, Munich</title>
+  <path d="M8 56H56"/>
+  <path d="M11 56V25H25V56"/>
+  <path d="M39 56V25H53V56"/>
+  <path d="M13 25C9 18 14 14 18 12C22 14 27 18 23 25M18 12V6"/>
+  <path d="M41 25C37 18 42 14 46 12C50 14 55 18 51 25M46 12V6"/>
+  <path d="M25 38L32 28L39 38"/>
+  <path d="M18 32V37M18 44V49M46 32V37M46 44V49"/>
+  <path d="M32 47V56"/>
+</svg>

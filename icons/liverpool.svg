@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Royal Liver Building, Liverpool</title>
+  <rect x="6" y="39" width="52" height="17"/>
+  <path d="M9 39V23H23V39"/>
+  <path d="M41 39V23H55V39"/>
+  <path d="M12 23V20A4 4 0 0 1 20 20V23"/>
+  <path d="M44 23V20A4 4 0 0 1 52 20V23"/>
+  <path d="M11 6.5L16 10.5L21 6.5M16 10.5V16"/>
+  <path d="M43 6.5L48 10.5L53 6.5M48 10.5V16"/>
+  <path d="M15 45V50M23.5 45V50M32 45V50M40.5 45V50M49 45V50"/>
+  <circle cx="16" cy="31" r="2.7"/>
+  <circle cx="48" cy="31" r="2.7"/>
+</svg>

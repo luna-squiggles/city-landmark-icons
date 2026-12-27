@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wiener Riesenrad, Vienna</title>
+  <path d="M49.2 25.5h5.5v5h-5.5zM43.4 39.6h5.5v5h-5.5zM29.2 45.5h5.5v5h-5.5zM15.1 39.6h5.5v5h-5.5zM9.2 25.5h5.5v5h-5.5zM15.1 11.4h5.5v5h-5.5zM29.2 5.5h5.5v5h-5.5zM43.4 11.4h5.5v5h-5.5z"/>
+  <path d="M51.7 31.6A20 20 0 0 1 48.5 39.3M43.3 44.5A20 20 0 0 1 35.6 47.7M28.4 47.7A20 20 0 0 1 20.7 44.5M15.5 39.3A20 20 0 0 1 12.3 31.6M12.3 24.4A20 20 0 0 1 15.5 16.7M20.7 11.5A20 20 0 0 1 28.4 8.3M35.6 8.3A20 20 0 0 1 43.3 11.5M48.5 16.7A20 20 0 0 1 51.7 24.4"/>
+  <path d="M35.0 28.0L48.6 28.0M34.1 30.1L43.7 39.7M29.9 30.1L20.3 39.7M29.0 28.0L15.4 28.0M29.9 25.9L20.3 16.3M32.0 25.0L32.0 11.4M34.1 25.9L43.7 16.3"/>
+  <path d="M31 31L21 56M33 31L43 56"/>
+  <path d="M16 56H48"/>
+  <circle cx="32" cy="28" r="3"/>
+</svg>

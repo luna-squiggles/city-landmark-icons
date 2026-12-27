@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Colosseum, Rome</title>
+<path d="M6 56V17Q20 10 37 12V20L45 23V31L58 34V56Z"/>
+<path d="M6 39H58"/>
+<path d="M11.5 56V49A3 3 0 0 1 17.5 49V56"/>
+<path d="M23 56V49A3 3 0 0 1 29 49V56"/>
+<path d="M35 56V49A3 3 0 0 1 41 49V56"/>
+<path d="M46.5 56V49A3 3 0 0 1 52.5 49V56"/>
+<path d="M11.5 39V28A3 3 0 0 1 17.5 28V39"/>
+<path d="M23 39V28A3 3 0 0 1 29 28V39"/>
+<path d="M35 39V33A3 3 0 0 1 41 33V39"/>
+</svg>

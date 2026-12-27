@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Charles Bridge tower, Prague</title>
+  <path d="M19 56V29H45V56"/>
+  <path d="M26 56V46Q26 41 32 37Q38 41 38 46V56"/>
+  <path d="M15 29V20L18.5 11L22 20V29Z"/>
+  <path d="M42 29V20L45.5 11L49 20V29Z"/>
+  <path d="M22 18L27 9H37L42 18"/>
+  <path d="M27 9V5.5M37 9V5.5"/>
+  <path d="M19 43H5.5M45 43H58.5"/>
+  <path d="M13 56C13 52 10 49 5.5 49M51 56C51 52 54 49 58.5 49"/>
+</svg>

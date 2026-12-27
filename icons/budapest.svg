@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Hungarian Parliament, Budapest</title>
+  <path d="M5.5 56V42H58.5V56Z"/>
+  <path d="M24 42V30H40V42"/>
+  <path d="M24 30C24 22 28 18 32 15C36 18 40 22 40 30"/>
+  <path d="M32 15V5.5"/>
+  <path d="M12 42V31L15 22L18 31V42"/>
+  <path d="M46 42V31L49 22L52 31V42"/>
+  <path d="M5.5 42V35M58.5 42V35"/>
+  <path d="M12 48V56M18.7 48V56M25.4 48V56M32 48V56M38.6 48V56M45.3 48V56M52 48V56"/>
+  <path d="M32 24V30"/>
+</svg>

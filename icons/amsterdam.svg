@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Canal houses, Amsterdam</title>
+  <path d="M5.5 56H58.5"/>
+  <path d="M6 56V27H10V21H13V15H16V21H19V27H23"/>
+  <path d="M23 56V22C27 21 28 17 28 13A4 4 0 0 1 36 13C36 17 37 21 41 22V56"/>
+  <path d="M41 28L49.5 16L58 28V56"/>
+  <path d="M11.5 34V39M17.5 34V39"/>
+  <path d="M29 28V33M35 28V33M29 40V45M35 40V45"/>
+  <path d="M46.5 34V39M52.5 34V39"/>
+  <path d="M14.5 56V47M49.5 56V47"/>
+</svg>

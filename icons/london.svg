@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Elizabeth Tower (Big Ben), London</title>
+  <path d="M21 56H43"/>
+  <path d="M25 56V37M39 56V37"/>
+  <path d="M32 43V56"/>
+  <rect x="22" y="19" width="20" height="18"/>
+  <circle cx="32" cy="28" r="5.3"/>
+  <path d="M24.5 19L28 12H36L39.5 19"/>
+  <path d="M28 12L32 5.3L36 12"/>
+</svg>

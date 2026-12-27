@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Sagrada Família, Barcelona</title>
+<path d="M8 56V38Q8.5 27 14 18Q19.5 27 20 38V56"/>
+<path d="M20 56V34Q20.5 18 26 9Q31.5 18 32 34V56"/>
+<path d="M32 56V34Q32.5 18 38 9Q43.5 18 44 34V56"/>
+<path d="M44 56V38Q44.5 27 50 18Q55.5 27 56 38V56"/>
+<path d="M14 29V35M26 20V25M38 20V25M50 29V35"/>
+<path d="M26 31V36M38 31V36"/>
+<path d="M20 56L32 42L44 56"/>
+<path d="M8 56H56"/>
+<circle cx="14" cy="14.5" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="26" cy="5.8" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="38" cy="5.8" r="1.8" fill="currentColor" stroke="none"/>
+<circle cx="50" cy="14.5" r="1.8" fill="currentColor" stroke="none"/>
+</svg>

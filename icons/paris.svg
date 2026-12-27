@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Eiffel Tower, Paris</title>
+  <path d="M12 56C23 43 29.5 27 30.5 9"/>
+  <path d="M52 56C41 43 34.5 27 33.5 9"/>
+  <path d="M32 5.3V9"/>
+  <path d="M20 44H44"/>
+  <path d="M25.5 31H38.5"/>
+  <path d="M22 56C23 48 27 44 32 44S41 48 42 56"/>
+  <path d="M12 56H22M42 56H52"/>
+</svg>

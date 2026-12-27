@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Nyhavn houses and a boat, Copenhagen</title>
+  <path d="M6 56V28L12.5 19L19 28V56"/>
+  <path d="M19 28V24L25.5 14L32 24V41"/>
+  <path d="M6 56H24"/>
+  <path d="M12.5 33V38M12.5 45V50M25.5 29V34"/>
+  <path d="M26 46H58.5C58 52 55 56 50 56H35C30 56 27 52 26 46Z"/>
+  <path d="M42 46V6"/>
+  <path d="M42 10L55 40H42"/>
+</svg>

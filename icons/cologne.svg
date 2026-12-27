@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cologne Cathedral, Cologne</title>
+  <path d="M7 56H57"/>
+  <path d="M10 56V31L18.5 5.5L27 31V56"/>
+  <path d="M37 56V31L45.5 5.5L54 31V56"/>
+  <path d="M10 31H27M37 31H54"/>
+  <path d="M10 31V24M27 31V24M37 31V24M54 31V24"/>
+  <path d="M27 41L32 32L37 41"/>
+  <path d="M18.5 38V49M45.5 38V49"/>
+  <path d="M32 47V56"/>
+</svg>

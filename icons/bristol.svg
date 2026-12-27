@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Clifton Suspension Bridge, Bristol</title>
+  <path d="M5.5 40H58.5"/>
+  <path d="M9 40V16H16V40M9 23H16"/>
+  <path d="M48 40V16H55V40M48 23H55"/>
+  <path d="M16 16Q32 50 48 16"/>
+  <path d="M9 16L5.5 23M55 16L58.5 23"/>
+  <path d="M26 30.5V40M32 33V40M38 30.5V40"/>
+  <path d="M12 40L17 47L14 56H5.5"/>
+  <path d="M52 40L47 47L50 56H58.5"/>
+  <path d="M23 56H41"/>
+</svg>
