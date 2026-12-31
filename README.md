@@ -1,30 +1,46 @@
 # City Landmark Icons
 
-One landmark for each of 60 cities, drawn as matching line icons, with a list that says which icon belongs to which city.
+A set of 60 SVG line icons, each depicting a landmark associated with one city, with a dataset that links each icon to its city, country codes and coordinates.
 
-![All 60 icons](sheet.png)
+![Contact sheet of the 60 icons](sheet.png)
 
-## Use them
+## Contents
 
-- `icons/<city>.svg`: 64 by 64, one 2.5 line, `currentColor`, so they take the colour of the text around them.
-- `cities.json`: for each city, its name, country codes, latitude and longitude, landmark and icon file. Use the coordinates to find the nearest city to a place.
+| Path | Description |
+|---|---|
+| `icons/` | One SVG file per city |
+| `cities.json` | City names, country codes, coordinates, landmarks and icon paths |
+| `STYLE.md` | Drawing specification |
+| `tools/check.py` | Validation script and contact sheet generator |
+
+## Specification
+
+Each icon has a 64 by 64 view box and a uniform stroke width of 2.5. Strokes use `currentColor` and therefore inherit the surrounding text colour when the SVG is placed inline. The icons are intended to remain legible at 28 pixels. The full specification is given in [STYLE.md](STYLE.md).
+
+Entries in `cities.json` take the following form:
 
 ```json
 { "id": "london", "name": "London", "countries": ["GB"], "latitude": 51.5074, "longitude": -0.1278, "landmark": "Elizabeth Tower (Big Ben)", "icon": "icons/london.svg" }
 ```
 
-For iOS, put the SVGs in an asset catalog as template images with "Preserve Vector Data" on. Replace `currentColor` with `#000000` first.
+The coordinates can be used to select the icon nearest to a given location.
 
-## Add a city
+## Use on iOS
 
-1. Read [STYLE.md](STYLE.md).
-2. Add the city to `cities.json` and its icon to `icons/`.
-3. Run `python3 tools/check.py sheet.png`, look at the sheet, and open a pull request.
+Replace `currentColor` with `#000000`, then add the files to an asset catalogue as template images with "Preserve Vector Data" enabled.
 
-## Good to know
+## Contributing
 
-The icons were drawn with AI (Claude), from scratch rather than traced, and simplified to read at small sizes. A few are hard to recognise without a label, such as Oslo, Manchester and Lagos. Better drawings are welcome.
+New icons should follow [STYLE.md](STYLE.md). Add the drawing to `icons/` and a corresponding entry to `cities.json`, then run:
+
+    python3 tools/check.py sheet.png
+
+The script validates each icon and regenerates the contact sheet, which requires Google Chrome on macOS. Changes may be submitted as a pull request.
+
+## Provenance and limitations
+
+The icons were generated with Claude and were not traced from existing artwork. Forms are simplified for small sizes, and some landmarks, including those for Oslo, Manchester and Lagos, are difficult to identify without a label. Improved drawings are welcome.
 
 ## Licence
 
-[MIT](LICENSE)
+Released under the [MIT licence](LICENSE).
